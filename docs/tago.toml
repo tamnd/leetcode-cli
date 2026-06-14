@@ -1,0 +1,10 @@
+title       = "leetcode"
+baseURL     = "https://leetcode-cli-cli.tamnd.com/"
+description = "Browse LeetCode problems and daily challenges"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/leetcode-cli-cli"
