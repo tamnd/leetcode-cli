@@ -88,6 +88,8 @@ leetcode is an independent tool and is not affiliated with LeetCode.`,
 
 	root.AddCommand(
 		app.listCmd(),
+		app.problemsCmd(),
+		app.problemCmd(),
 		app.dailyCmd(),
 		app.questionCmd(),
 		newVersionCmd(),

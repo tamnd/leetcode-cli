@@ -73,8 +73,8 @@ type graphqlErrors []struct {
 type problemListResponse struct {
 	Data struct {
 		ProblemsetQuestionList struct {
-			Total     int              `json:"total"`
-			Questions []lcProblemWire  `json:"questions"`
+			Total     int             `json:"total"`
+			Questions []lcProblemWire `json:"questions"`
 		} `json:"problemsetQuestionList"`
 	} `json:"data"`
 	Errors graphqlErrors `json:"errors"`
